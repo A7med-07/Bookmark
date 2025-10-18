@@ -1,0 +1,90 @@
+body {
+   background-color: #F7ECDE;
+}
+
+a{
+   text-decoration: none;
+   color: black;
+}
+
+::after,
+::before {
+   box-sizing: border-box;
+}
+
+h1 {
+   color: #352E28;
+   font-size: 50px;
+   font-weight: 500;
+   font-family: "Pacifico", cursive;
+   font-weight: 400;
+   font-style: normal;
+   position: relative;
+}
+
+h1::after {
+   content: '';
+   display: block;
+   background-color: #FEC260;
+   width: 100%;
+   height: 25%;
+   position: absolute;
+   top: 50px;
+   left: 50%;
+   transform: translate(-50%, -50%);
+   transition: all 1s;
+   z-index: -1;
+}
+
+h1:hover::after {
+   background-color: #a1e208;
+}
+
+.my-border {
+   border-style: dotted;
+   border-width: 2px 0 2px 0;
+   border-color: #352E28;
+}
+
+.my-border h2 {
+   font-family: "Righteous", sans-serif;
+   font-weight: 400;
+   font-style: normal;
+}
+
+.text-gradient {
+   font-weight: bold;
+   background-image: linear-gradient(to right, rgba(18, 145, 18, 0.726), rgba(233, 233, 82, 0.849));
+   background-clip: text;
+   -webkit-background-clip: text;
+   -webkit-text-fill-color: transparent;
+}
+
+.submit-btn {
+   margin: 20px auto;
+   color: #fff;
+   background-color: #d1512d;
+   transition: all 0.5s;
+}
+
+.submit-btn:hover {
+   color: #fff;
+   background-color: #bb4120;
+   transform: scale(1.1);
+}
+
+.visit{
+   background-color: #9cdb09 ;
+}
+
+.Delete{
+   background-color: #DC3545;
+}
+.Delete:hover{
+background-color:#da3242;
+}
+
+.visit:hover{
+   background-color: #9dd31e;
+}
+
